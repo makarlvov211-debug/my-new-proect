@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Арина - Бальные танцы</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Арина</h1>
+            <p class="subtitle">Бальные танцы</p>
+        </header>
+
+        <section class="about">
+            <h2>Обо мне</h2>
+            <p>Привет! Я Арина, и моя страсть — бальные танцы. 
+            Танцы для меня — это не просто движение под музыку, 
+            это искусство, которое объединяет грацию, силу и эмоции.</p>
+        </section>
+
+        <section class="dance-styles">
+            <h2>Мои танцы</h2>
+            <div class="dance-grid">
+                <div class="dance-card">
+                    <h3>Вальс</h3>
+                    <p>Плавные движения и элегантность</p>
+                </div>
+                <div class="dance-card">
+                    <h3>Танго</h3>
+                    <p>Страсть и характер</p>
+                </div>
+                <div class="dance-card">
+                    <h3>Ча-ча-ча</h3>
+                    <p>Ритм и энергия</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="quote-section">
+            <h2>Мой девиз</h2>
+            <button class="quote-btn" onclick="showQuote()">Показать цитату</button>
+            <p id="quote" class="quote-text"></p>
+        </section>
+
+        <footer>
+            <p>© 2027 Арина. Все права защищены.</p>
+        </footer>
+    </div>
+
+    <script>
+        function showQuote() {
+            const quoteElement = document.getElementById('quote');
+            quoteElement.textContent = '«Никогда не откладывай на завтра то, что можно сделать послезавтра»';
+            quoteElement.classList.add('visible');
+        }
+    </script>
+</body>
+</html>
